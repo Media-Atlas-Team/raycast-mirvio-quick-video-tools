@@ -1,0 +1,48 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "mirvio-quick-video-tools",
+  "title": "Mirvio Quick Video Tools",
+  "description": "2-keystroke launcher for Mirvio Free Video Ad Audit, Video Masher, Script Diff, Aspect Ratio Padder, and 2026/2027 Ad Safe-Zone Reference (Media Atlas).",
+  "icon": "command-icon.png",
+  "author": "media-atlas",
+  "categories": [
+    "Media",
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "video-ad-audit",
+      "title": "Open Free Video Ad Audit",
+      "description": "Launch Mirvio Free Video Ad Audit (Audio LUFS, 0-5s Hook Frames & Specs)",
+      "mode": "no-view"
+    },
+    {
+      "name": "video-tools",
+      "title": "Launch Mirvio Video Tools",
+      "description": "Quick launcher for Video Ad Audit, Video Masher, Script Diff, Aspect Ratio Padder & Hosted MCP",
+      "mode": "view"
+    },
+    {
+      "name": "safe-zone-reference",
+      "title": "Safe-Zone Quick Reference",
+      "description": "Offline 2026/2027 safe-zone pixel dimensions for TikTok, IG Reels, YT Shorts, Meta & NewsBreak",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.93.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint",
+    "test": "NODE_OPTIONS=--max-old-space-size=512 node --test test.mjs"
+  }
+}
