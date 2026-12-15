@@ -59,6 +59,22 @@ export const MIRVIO_VIDEO_TOOLS: MirvioToolEntry[] = [
     keywords: ['script', 'diff', 'copy', 'vsl', 'hooks'],
   },
   {
+    id: 'meta-ad-preview-and-safe-zone',
+    title: 'Meta Ad Preview & Safe Zone',
+    subtitle: 'Preview Meta Feed, Stories & Reels UI chrome and safe-zone overlays locally',
+    url: `${MIRVIO_ORIGIN}/tools/meta-ad-preview-and-safe-zone`,
+    category: 'Free Web Tool',
+    keywords: ['meta', 'facebook', 'instagram', 'reels', 'preview', 'safe-zone'],
+  },
+  {
+    id: 'social-to-native-ad-adapter',
+    title: 'Social-to-Native Ad Adapter',
+    subtitle: 'Adapt social creatives into NewsBreak, MSN, Yahoo, Taboola, Outbrain & MGID native specs',
+    url: `${MIRVIO_ORIGIN}/tools/social-to-native-ad-adapter`,
+    category: 'Free Web Tool',
+    keywords: ['native', 'adapter', 'social', 'newsbreak', 'msn', 'yahoo', 'taboola'],
+  },
+  {
     id: 'ad-aspect-ratio-padder',
     title: 'Ad Aspect Ratio Padder',
     subtitle: 'Reframe 16:9 / 4:5 / 1:1 / 9:16 creatives with clean blur or crop padding',
@@ -68,8 +84,8 @@ export const MIRVIO_VIDEO_TOOLS: MirvioToolEntry[] = [
   },
   {
     id: 'hosted-mcp',
-    title: 'Mirvio Hosted MCP Server',
-    subtitle: '7 live MCP tools & 9 cloud video/audio operations at mirvio.ai/api/mcp',
+    title: 'Mirvio Hosted MCP Server (v1.2.0)',
+    subtitle: '8 live MCP tools & 9 cloud video/audio operations at mirvio.ai/api/mcp',
     url: `${MIRVIO_ORIGIN}/mcp`,
     category: 'Hosted MCP',
     keywords: ['mcp', 'api', 'claude', 'cursor', 'automation'],

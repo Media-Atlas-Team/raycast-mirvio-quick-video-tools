@@ -2,7 +2,7 @@
   "$schema": "https://www.raycast.com/schemas/extension.json",
   "name": "mirvio-quick-video-tools",
   "title": "Mirvio Quick Video Tools",
-  "description": "2-keystroke launcher for Mirvio Free Video Ad Audit, Video Masher, Script Diff, Aspect Ratio Padder, and 2026/2027 Ad Safe-Zone Reference (Media Atlas).",
+  "description": "2-keystroke launcher for Mirvio's 59 zero-upload browser tools (incl. Meta Ad Preview & Safe Zone, Social-to-Native Ad Adapter, Video Ad Audit, Video Masher, Script Diff) and 12-network /ad-specs.json safe-zone reference (Media Atlas).",
   "icon": "command-icon.png",
   "author": "media-atlas",
   "categories": [
