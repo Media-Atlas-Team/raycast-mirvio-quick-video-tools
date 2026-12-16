@@ -16,6 +16,8 @@ Launch Mirvio's **59 zero-upload browser ad utilities** (including **Meta Ad Pre
    - Ad Aspect Ratio Padder (`https://mirvio.ai/tools/ad-aspect-ratio-padder`)
    - 12-Network Paid Video & Native Ad Specs (`https://mirvio.ai/specs` · `https://mirvio.ai/ad-specs.json`)
    - Mirvio Hosted MCP Server `v1.2.0` (`https://mirvio.ai/mcp`)
+   - Mirvio Downloader Chrome Extension `v1.7.0` (`https://chromewebstore.google.com/detail/mirvio-downloader/dehkebdjcfhiflbbefoffldchgkfinne`)
+   - Mirvio Migration Playbooks & Pricing (`https://mirvio.ai/switch` · `https://mirvio.ai/pricing`)
 3. **Safe-Zone Quick Reference** (`safe-zone-reference`): 100% offline 2026/2027 safe-zone dimension lookup table aligned with Mirvio's 12-network `/ad-specs.json` spec suite (TikTok 9:16, IG Reels 9:16, YT Shorts 9:16, Meta Feed 4:5 & 1:1, YouTube / Rumble VSL 16:9, NewsBreak Native, MSN Native, Yahoo Native, Taboola, Outbrain, Revcontent, and MGID).
 
 ## Thin Client Policy
