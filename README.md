@@ -27,3 +27,9 @@ This MIT-licensed Raycast extension is a thin UI launcher and offline safe-zone 
 ## Publisher
 
 Media Atlas — `contact@mediaatl.as`
+## Browser Extensions & Partner Program
+
+- **Chrome Extension (Live v1.7.0):** [Mirvio Downloader on Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader/dehkebdjcfhiflbbefoffldchgkfinne) — zero-watermark local MP4/WebM/MOV saves, 9:16 & 4:5 Safe-Zone Overlays, instant Video Spec Check, and optional Mirvio Cloud HLS capture.
+- **Firefox Add-ons (Live on AMO):** [Video Ad Specs Inspector](https://addons.mozilla.org/en-US/firefox/addon/video-ad-specs-inspector/) · [Ad Safe-Zone Overlay](https://addons.mozilla.org/en-US/firefox/addon/ad-safe-zone-overlay-by-mirvio/) · [VSL Timer & Hook Marker](https://addons.mozilla.org/en-US/firefox/addon/vsl-timer-hook-marker/) · [VSL Word-Count & CTA Heatmap](https://addons.mozilla.org/en-US/firefox/addon/vsl-word-count-cta-heatmap/)
+- **Extensions Hub & 2027 Comparisons:** [mirvio.ai/extensions](https://mirvio.ai/extensions) · [mirvio.ai/compare](https://mirvio.ai/compare) (vs Frame.io, Loom, Descript, CapCut, Foreplay, MagicBrief, Atria, Motion, Cobalt, Downie) · [llms.txt](https://mirvio.ai/llms.txt)
+- **Partner Program:** [mirvio.ai/affiliates](https://mirvio.ai/affiliates) — earn **35% recurring lifetime commission** via Whop on Mirvio & SwipeHarbor All-Access Bundle referrals.
