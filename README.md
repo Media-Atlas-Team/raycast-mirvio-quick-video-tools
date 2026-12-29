@@ -33,3 +33,8 @@ Media Atlas — `contact@mediaatl.as`
 - **Firefox Add-ons (Live on AMO):** [Video Ad Specs Inspector](https://addons.mozilla.org/en-US/firefox/addon/video-ad-specs-inspector/) · [Ad Safe-Zone Overlay](https://addons.mozilla.org/en-US/firefox/addon/ad-safe-zone-overlay-by-mirvio/) · [VSL Timer & Hook Marker](https://addons.mozilla.org/en-US/firefox/addon/vsl-timer-hook-marker/) · [VSL Word-Count & CTA Heatmap](https://addons.mozilla.org/en-US/firefox/addon/vsl-word-count-cta-heatmap/)
 - **Extensions Hub & 2027 Comparisons:** [mirvio.ai/extensions](https://mirvio.ai/extensions) · [mirvio.ai/compare](https://mirvio.ai/compare) (vs Frame.io, Loom, Descript, CapCut, Foreplay, MagicBrief, Atria, Motion, Cobalt, Downie) · [llms.txt](https://mirvio.ai/llms.txt)
 - **Partner Program:** [mirvio.ai/affiliates](https://mirvio.ai/affiliates) — earn **35% recurring lifetime commission** via Whop on Mirvio & SwipeHarbor All-Access Bundle referrals.
+
+
+## Unified Browser CapCut Alternative (`/editor`)
+
+Mirvio now unifies multi-clip editing, 1-click **Auto-Cut Silence**, WYSIWYG **Color Filters & Transitions**, built-in **AI Auto-Captions** (all-clips Whisper transcription + inline cue editor + `.SRT`/`.VTT` export), and a **4-Track Visual Timeline** (`V1 Video`, `T1 Hook`, `C1 Subs`, `A1 Audio`) directly in the browser with zero watermarks: [`https://mirvio.ai/features/video-editor`](https://mirvio.ai/features/video-editor) · [`https://mirvio.ai/editor`](https://mirvio.ai/editor).
